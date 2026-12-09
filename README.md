@@ -6,7 +6,7 @@ MaizeReasoner builds a maize knowledge graph from local research papers and mole
 
 ## Example knowledge graph snapshot
 
-The citation edition of the MaizeReasoner graph includes a SQLite database, a bibliography of 14,822 maize research articles and a Python tool for tracing graph identifiers to source publications. For example, relation `L00000001` resolves to the ZmCCT study published in *BMC Plant Biology* in 2021 (DOI `10.1186/s12870-021-03231-y`). The Hugging Face request page for manually approved access is being prepared.
+The citation edition of the MaizeReasoner graph includes a SQLite database, a bibliography of 14,822 maize research articles and a Python tool for tracing graph identifiers to source publications. For example, relation `L00000001` resolves to the ZmCCT study published in *BMC Plant Biology* in 2021 (DOI `10.1186/s12870-021-03231-y`). Sign in on the [Hugging Face dataset page](https://huggingface.co/datasets/ALK-CGR/MaizeReasoner-KG) and submit an access request. The authors review each request manually. Once approved, download `graph.zip` from the dataset files.
 
 The software license for the original construction code in `build/` excludes the snapshot. Source materials retain their respective terms. The archive includes the bibliography and links to the original publications. The [molecular source list](knowledge_graph/SOURCES.md) identifies the providers of the molecular reference data.
 

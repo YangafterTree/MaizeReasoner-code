@@ -6,7 +6,7 @@ MaizeReasoner 使用本地论文和分子数据库文件构建玉米知识图谱
 
 ## 示例知识图谱快照
 
-MaizeReasoner 知识图谱的引用版包含 SQLite 数据库、14,822 篇玉米研究论文的书目，以及按图谱标识查询来源论文的 Python 工具。例如，关系 `L00000001` 可追溯到 2021 年发表于 *BMC Plant Biology* 的 ZmCCT 研究（DOI `10.1186/s12870-021-03231-y`）。用于人工审批下载申请的 Hugging Face 页面正在准备中。
+MaizeReasoner 知识图谱的引用版包含 SQLite 数据库、14,822 篇玉米研究论文的书目，以及按图谱标识查询来源论文的 Python 工具。例如，关系 `L00000001` 可追溯到 2021 年发表于 *BMC Plant Biology* 的 ZmCCT 研究（DOI `10.1186/s12870-021-03231-y`）。请登录 [Hugging Face 数据集页面](https://huggingface.co/datasets/ALK-CGR/MaizeReasoner-KG) 并提交访问申请。作者逐一审核；获批后可在数据集的文件页面下载 `graph.zip`。
 
 `build/` 目录中原创构图代码的软件许可证不适用于该快照。来源材料适用各自的使用条款。压缩包内的书目提供原文链接，[分子数据库清单](knowledge_graph/SOURCES.md)列出分子参考数据的来源。
 
