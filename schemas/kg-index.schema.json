@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Native graph index rows accepted by build/index.py",
+  "type": "object",
+  "oneOf": [
+    {
+      "required": [
+        "article_id",
+        "meta_path"
+      ],
+      "properties": {
+        "article_id": {
+          "type": "string"
+        },
+        "meta_path": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "required": [
+        "point_id",
+        "article_id",
+        "point_brief"
+      ],
+      "properties": {
+        "point_id": {
+          "type": "string"
+        },
+        "article_id": {
+          "type": "string"
+        },
+        "point_brief": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "required": [
+        "entity_id",
+        "entity_name"
+      ],
+      "properties": {
+        "entity_id": {
+          "type": "string"
+        },
+        "entity_name": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "required": [
+        "relation_id",
+        "active_entity_name",
+        "passive_entity_name",
+        "biological_polarity"
+      ],
+      "properties": {
+        "relation_id": {
+          "type": "string"
+        },
+        "active_entity_name": {
+          "type": "string"
+        },
+        "passive_entity_name": {
+          "type": "string"
+        },
+        "biological_polarity": {
+          "type": "string"
+        }
+      }
+    }
+  ]
+}

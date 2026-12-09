@@ -1,0 +1,26 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.lake/
+work/
+inputs/
+/literature/
+paper_database/
+runs/
+KG/
+KG_audit/
+*.sqlite*
+*.db
+*.log
+*.zip
+/knowledge_graph/*
+!/knowledge_graph/SOURCES.md
+*.pdf
+*.png
+
+# Keep input examples empty; real research files belong in the data workspace.
+/examples/**
+!/examples/**/
+!/examples/**/*.example

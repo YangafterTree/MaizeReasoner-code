@@ -1,0 +1,4 @@
+External condition only:
+- condition may contain only context outside the triple itself.
+- A valid condition usually contains time point, comparison group, experimental system, developmental stage, tissue not already passive_entity, genotype background not already active/passive, or inoculation context.
+- If the context is already active_entity, relation, or passive_entity, use "none".

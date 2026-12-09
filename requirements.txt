@@ -1,0 +1,11 @@
+httpx>=0.27,<1
+openai>=1,<3
+ftfy>=6,<7
+pandas>=2,<4
+lxml>=5
+pysbd==0.3.4
+Pillow>=10
+numpy>=1.26
+
+jsonschema>=4,<5
+scikit-learn>=1.4,<2

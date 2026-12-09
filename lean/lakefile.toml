@@ -1,0 +1,20 @@
+name = "maizelean"
+version = "0.7.0"
+defaultTargets = ["MaizeLean", "extension", "BridgeClosure", "AnswerBinding", "PathBinding"]
+
+[[lean_lib]]
+name = "MaizeLean"
+
+[[lean_lib]]
+name = "extension"
+roots = ["extension.InputBinding"]
+
+[[lean_lib]]
+name = "BridgeClosure"
+roots = ["Types", "PredicateContract", "BridgeClosure"]
+
+[[lean_lib]]
+name = "AnswerBinding"
+
+[[lean_lib]]
+name = "PathBinding"
